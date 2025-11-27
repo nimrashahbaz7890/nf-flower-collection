@@ -1,0 +1,21 @@
+.Header{
+    background-color: aqua;
+    width: 100%;
+    border: solid;
+    flex-wrap: wrap;
+     display: flex;
+}
+.Header h1{
+    padding: 20px;
+    font-style:oblique;
+}
+.sec{
+    display: flex;
+    padding: 2px;
+    margin:10px;
+    padding-top: 45px;
+    margin-right: 30px;
+}
+img{
+    width: 90px;
+}
